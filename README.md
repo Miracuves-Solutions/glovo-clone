@@ -1,11 +1,11 @@
 # Glovo Clone — White-Label Food Delivery & Restaurant Ordering Platform by Miracuves
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxlovo.mimeld.com)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxlove.mimeld.com)
 [![Website](https://img.shields.io/badge/Solution_Page-miracuves.com-0b0b10?style=for-the-badge)](https://miracuves.com/glovo-clone/)
 [![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/glovo-clone/#pricing)
 [![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/facts/)
 
-**MXLovo** is a production-ready, white-label Glovo clone: a complete food-delivery platform with customer, restaurant, and delivery-partner apps — delivered with **100% source code ownership** in **6 working days**.
+**MXLove** is a production-ready, white-label Glovo clone: a complete food-delivery platform with customer, restaurant, and delivery-partner apps — delivered with **100% source code ownership** in **6 working days**.
 
 > 🍔 **See it running before you talk to anyone.** Live customer app, restaurant panel, rider app, and admin console — demo credentials are printed on the [solution page](https://miracuves.com/glovo-clone#demo). No sales call required.
 
@@ -73,7 +73,7 @@ flowchart LR
 - ✅ 60 days post-launch support + 12 months of free updates
 - ✅ Documentation & handover
 
-**Pricing:** from **$6,699**, transparent on the [solution page](https://miracuves.com/glovo-clone/#pricing) — no "contact us for quote" games.
+**Pricing:** from **$3,299**, transparent on the [solution page](https://miracuves.com/glovo-clone/#pricing) — no "contact us for quote" games.
 
 ## 🆚 Why Not Build From Scratch?
 
@@ -108,10 +108,10 @@ This repository is a product overview. The full source code is delivered to clie
 TEMPLATE VARIABLE KEY — auto-generated from Netflix-Clone pattern
 ══════════════════════════════════════════════════
 {APP_NAME}        Glovo Clone
-{MX_NAME}         MXLovo
+{MX_NAME}         MXLove
 {CATEGORY}        Food Delivery & Restaurant Ordering Platform
-{DEMO_WEB}        mxlovo.mimeld.com
-{PRICE}           $6,699
+{DEMO_WEB}        mxlove.mimeld.com
+{PRICE}           $3,299
 {SLUG}            glovo-clone
 {SOLUTION_URL}    https://miracuves.com/glovo-clone/
 {VERTICAL}        food_delivery
